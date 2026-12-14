@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="QuizData.fs" />
+    <Compile Include="AnswerManager.fs" />
+    <Compile Include="QuizLogic.fs" />
+    <Compile Include="QuizView.fs" />
+    <Compile Include="QuizForm.fs" />
+    <Compile Include="ResultsForm.fs" />
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+</Project>
