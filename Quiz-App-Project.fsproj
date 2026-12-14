@@ -7,7 +7,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Compile Include="QuizData.fs" />
+    <Compile Include="QuizData .fs" />
     <Compile Include="AnswerManager.fs" />
     <Compile Include="QuizLogic.fs" />
     <Compile Include="QuizView.fs" />
