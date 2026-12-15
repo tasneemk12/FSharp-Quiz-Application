@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+
+ <ItemGroup>
+  <Compile Include="..\QuizData.fs" />
+  <Compile Include="..\AnswerManager.fs" />
+  <Compile Include="..\QuizLogic.fs" />
+  <Compile Include="QuizLogicTests.fs" />
+</ItemGroup>
+
+</Project>
